@@ -24,7 +24,7 @@ namespace _3NLIDTS_HermioneMoreno_03c
 
         private void btnLimpiar_Click(object sender, EventArgs e)
         {
-
+            MessageBox.Show("");
         }
     }
 }

@@ -32,7 +32,7 @@
             this.lbFahrenheit = new System.Windows.Forms.Label();
             this.lbKelvin = new System.Windows.Forms.Label();
             this.btnCalcular = new System.Windows.Forms.Button();
-            this.tbCelsius = new System.Windows.Forms.TextBox();
+            this.tbcelsiusxd = new System.Windows.Forms.TextBox();
             this.tbFehrenheit = new System.Windows.Forms.TextBox();
             this.tbKelvin = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
@@ -81,12 +81,12 @@
             this.btnCalcular.UseVisualStyleBackColor = false;
             this.btnCalcular.Click += new System.EventHandler(this.btnCalcular_Click);
             // 
-            // tbCelsius
+            // tbcelsiusxd
             // 
-            this.tbCelsius.Location = new System.Drawing.Point(336, 91);
-            this.tbCelsius.Name = "tbCelsius";
-            this.tbCelsius.Size = new System.Drawing.Size(160, 22);
-            this.tbCelsius.TabIndex = 4;
+            this.tbcelsiusxd.Location = new System.Drawing.Point(336, 91);
+            this.tbcelsiusxd.Name = "tbcelsiusxd";
+            this.tbcelsiusxd.Size = new System.Drawing.Size(160, 22);
+            this.tbcelsiusxd.TabIndex = 4;
             // 
             // tbFehrenheit
             // 
@@ -134,7 +134,7 @@
             this.Controls.Add(this.label4);
             this.Controls.Add(this.tbKelvin);
             this.Controls.Add(this.tbFehrenheit);
-            this.Controls.Add(this.tbCelsius);
+            this.Controls.Add(this.tbcelsiusxd);
             this.Controls.Add(this.btnCalcular);
             this.Controls.Add(this.lbKelvin);
             this.Controls.Add(this.lbFahrenheit);
@@ -152,7 +152,7 @@
         private System.Windows.Forms.Label lbFahrenheit;
         private System.Windows.Forms.Label lbKelvin;
         private System.Windows.Forms.Button btnCalcular;
-        private System.Windows.Forms.TextBox tbCelsius;
+        private System.Windows.Forms.TextBox tbcelsiusxd;
         private System.Windows.Forms.TextBox tbFehrenheit;
         private System.Windows.Forms.TextBox tbKelvin;
         private System.Windows.Forms.Label label4;
